@@ -1,186 +1,1119 @@
-<!DOCTYPE HTML>
-<!--
-	Verti by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Hora do QA</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="../assets/css/main.css" />
-	</head>
-	<body class="is-preload left-sidebar">
-		<div id="page-wrapper">
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-			<!-- Header -->
-				<div id="header-wrapper">
-					<header id="header" class="container">
+<head>
 
-						<!-- Logo -->
-						<div id="logo">
-							<h2>Hora do QA</h2>
-						</div>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cypress | Hora do QA</title>
+	<link rel="icon" type="image/png" href="../assets/images/logo.png">
+	<meta name="description"
+		content="Conheça o Cypress, uma das principais ferramentas de automação de testes para aplicações web. Entenda suas características, benefícios, recursos e como utilizá-lo em projetos de QA.">
+		<link rel="stylesheet" href="../assets/css/style.css">
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap"
+			rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+		<link rel="stylesheet" href="../assets/css/article.css">
 
-						<!-- Nav -->
-						<nav id="nav">
-							<ul>
-								<li class="current"><a href="../index.html">Home</a></li>
-								<li><a href="manuais.html">Testes Manuais</a></li>
-								<li><a href="performance.html">Testes de Performance</a></li>
-								<li><a href="perfil.html">Perfil do Especialista</a></li>
-							</ul>
-						</nav>
+</head>
 
-					</header>
-				</div>
+<body>
 
-			<!-- Main -->
-				<div id="main-wrapper">
-					<div class="container">
-						<div class="row gtr-200">
-							<div class="col-4 col-12-medium">
-								<div id="sidebar">
+	<!-- ========================= HEADER ========================= -->
 
-									<!-- Sidebar -->
-										<section>
-											<footer>
-												<a href="https://www.youtube.com/@horadoq2/playlists" class="button icon solid fa-arrow-circle-right">Youtube</a>
-											</footer>
-										</section>
+	<header class="header">
 
-										<section>
-											<h3>Vídeos</h3>
-											<ul class="style2">
-												<li><a href="#"></a>1 - </li>
-												<li><a href="#"></a>2 - </li>
-												<li><a href="#"></a></li>
-												<li><a href="#"></a></li>
-												<li><a href="#"></a></li>
-												<li><a href="#"></a></li>
-											</ul>
-										</section>
+		<div class="container">
 
-								</div>
 
-								<div id="sidebar">
+			<a href="../index.html" class="logo">
 
-									<!-- Sidebar -->
-										<section>
-											<footer>
-												<a href="https://quiz.papito.dev/cypress" class="button icon solid fa-arrow-circle-right">Cypress Quiz</a>
-											</footer>
-										</section>
+				<img src="../assets/images/logo.png" alt="Hora do QA">
 
-								</div>
-							</div>
+				<span>Hora do QA</span>
 
-							
-							<div class="col-8 col-12-medium imp-medium">
-								<div id="content">
+			</a>
 
-									<!-- Content -->
-										<article>
-
-											<a href="#" class="image featured"><img src="../images/articles/cypress.png" alt="Cypress" /></a>
-
-											<h2>Cypress</h2>
-											<h3>Revolucionando os Testes de Aplicações Web.</h3>
-
-											<p>À medida que a complexidade das aplicações web cresce e as expectativas dos usuários aumentam, a importância dos testes automatizados nunca foi tão crítica. Entre as diversas ferramentas disponíveis para testes, o Cypress destaca-se como uma solução poderosa e inovadora que está transformando a forma como as equipes de desenvolvimento abordam o teste de aplicações web. Este artigo explora as principais características, benefícios e práticas recomendadas do Cypress, oferecendo uma visão abrangente sobre por que essa ferramenta se tornou tão popular no mundo dos testes automatizados.</p>
-
-											<h3>O Que é o Cypress?</h3>
-											<p>Cypress é uma ferramenta de automação de testes de código aberto projetada para facilitar o teste de aplicações web. Lançado em 2015, o Cypress se diferencia das ferramentas tradicionais de teste por sua abordagem moderna e intuitiva. Em vez de usar o Selenium WebDriver, que funciona com um modelo de comunicação remoto, o Cypress opera diretamente no navegador, proporcionando uma integração mais próxima e um controle mais eficiente sobre o ambiente de teste.</p>
-
-											<h3>Características Principais do Cypress</h3>
-
-											<ol>
-												<li><strong>Arquitetura Direta no Navegador:</strong> O Cypress executa seus testes no mesmo ciclo de execução do navegador, o que elimina a necessidade de um servidor de testes separado. Essa abordagem reduz a complexidade e melhora a confiabilidade dos testes.</li>
-												<li><strong>Interatividade e Debugging:</strong> Uma das características mais notáveis do Cypress é sua interface gráfica interativa, que permite aos desenvolvedores ver os testes em tempo real enquanto eles são executados. A ferramenta também oferece poderosas capacidades de depuração, incluindo a visualização de snapshots dos testes e o acesso aos logs detalhados.</li>
-												<li><strong>API Simples e Intuitiva:</strong> O Cypress fornece uma API intuitiva e fácil de usar que simplifica a escrita de testes. Com comandos como cy.visit(), cy.get(), e cy.click(), a criação de testes se torna rápida e direta.</li>
-												<li><strong>Execução Rápida de Testes:</strong> Graças à sua arquitetura, o Cypress é conhecido por sua rapidez na execução de testes. Ele faz uso de técnicas de execução paralela e processamento assíncrono para acelerar o tempo de execução dos testes.</li>
-												<li><strong>Suporte a Testes End-to-End:</strong> Cypress é ideal para testes end-to-end, permitindo testar toda a aplicação de ponta a ponta, verificando a integração entre diferentes componentes e sistemas.</li>
-												<li><strong>Gerenciamento de Estado:</strong> O Cypress facilita o gerenciamento do estado da aplicação durante os testes, permitindo a manipulação e limpeza do estado do aplicativo antes e depois dos testes.</li>
-												<li><strong>Mocking e Stubbing:</strong> Cypress permite a criação de simulações e substituições de respostas de rede, o que é útil para testar a aplicação em cenários de rede específicos e controlar o ambiente de teste.</li>
-											</ol>
-
-											<h3>Benefícios do Cypress</h3>
-
-											<ol>
-												<li><strong>Configuração e Manutenção Simplificadas</strong> A configuração do Cypress é direta, e a manutenção dos testes é facilitada por sua API simples e pelas atualizações contínuas que melhoram a ferramenta.</li>
-												<li><strong>Feedback Rápido:</strong> A execução em tempo real e a interface visual permitem que os desenvolvedores recebam feedback instantâneo, ajudando a identificar e corrigir problemas rapidamente.</li>
-												<li><strong>Reprodutibilidade e Consistência:</strong> A execução dos testes diretamente no navegador reduz a variabilidade nos resultados dos testes, tornando-os mais consistentes e confiáveis.</li>
-												<li><strong>Documentação e Comunidade Ativas:</strong> O Cypress possui uma documentação extensa e uma comunidade ativa que contribui para o suporte e desenvolvimento contínuo da ferramenta.</li>
-												<li><strong>Integração com CI/CD:</strong> O Cypress pode ser facilmente integrado a pipelines de Integração Contínua e Entrega Contínua (CI/CD), permitindo a execução automática dos testes como parte do fluxo de trabalho de desenvolvimento.</li>
-											</ol>
-
-											<h3>Como Começar com o Cypress</h3>
-											
-											<ol>
-												<li><strong>Instalação:</strong> A instalação do Cypress é simples e pode ser feita via npm (Node Package Manager). Basta executar o comando npm install cypress --save-dev no diretório do seu projeto.</li>
-												<li><strong>Escrita de Testes:</strong> : Crie uma estrutura de diretórios para os testes e comece a escrever casos de teste utilizando a API do Cypress. Os testes são armazenados na pasta cypress/integration e podem ser executados diretamente através da interface gráfica ou via linha de comando.</li>
-												<li><strong>Execução de Testes:</strong> Inicie a interface gráfica do Cypress com o comando npx cypress open, onde você pode visualizar e executar os testes em um ambiente interativo. Alternativamente, execute os testes em modo headless com o comando npx cypress run.</li>
-												<li><strong>Análise de Resultados:</strong> Após a execução dos testes, analise os resultados na interface do Cypress ou no terminal. Use os logs e snapshots para depuração e resolução de problemas.</li>
-											</ol>
-
-											<h3>Práticas Recomendadas</h3>
-
-											<ol>
-												<li><strong>Organize Seus Testes:</strong> Estruture os testes de forma lógica, utilizando pastas e arquivos para organizar diferentes tipos de testes e funcionalidades.</li>
-												<li><strong>Use Testes de Unidade e End-to-End:</strong> Combine testes unitários com testes end-to-end para garantir uma cobertura completa e a confiabilidade da aplicação em diferentes níveis.</li>
-												<li><strong>Mantenha Seus Testes Independentes:</strong> Certifique-se de que os testes sejam independentes e não dependam de outros testes para evitar falhas intermitentes e difíceis de diagnosticar.</li>
-												<li><strong>Aproveite o Mocking e Stubbing:</strong> Utilize o mocking e stubbing para controlar as respostas da rede e simular diferentes cenários sem depender de serviços externos.</li>
-												<li><strong>Integre com CI/CD:</strong> Configure a execução automática dos testes em pipelines CI/CD para garantir que a qualidade do código seja verificada continuamente.</li>
-											</ol>
-
-											<h3>Conclusão</h3>
-
-											<p>O Cypress está rapidamente se consolidando como uma das principais ferramentas para a automação de testes de aplicações web, oferecendo uma combinação de facilidade de uso, performance e robustez. Sua abordagem moderna e suas capacidades avançadas fazem dela uma escolha atraente para equipes de desenvolvimento que buscam melhorar a qualidade de seus produtos enquanto aceleram o ciclo de desenvolvimento. Com uma comunidade ativa e um desenvolvimento contínuo, o Cypress promete continuar inovando e atendendo às necessidades crescentes do ecossistema de testes de software.</p>
-
-										</article>
-
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-
-			<!-- Footer -->
-		<div id="footer-wrapper">
-			<footer id="footer" class="container">
-				<div class="row">
-					<div class="col-12">
-						<div id="copyright">
-							<section class="widget contact last">
-								<h3>Nossos Canais</h3>
-								<ul>
-									<li><a href="https://www.youtube.com/@horadoqa" class="icon brands fa-youtube"><span
-												class="label">Pinterest</span></a></li>
-									<li><a href="https://discord.gg/eAECuDbt" class="icon brands fa-discord"><span
-												class="label">Twitter</span></a></li>
-								</ul>
-							</section>
-							<ul class="menu">
-								<li>&copy; Todos os direitos reservados</li>
-								<li>Design: Ricardo Fahham</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-			</footer>
+			<nav>
+				<ul>
+					<li><a href="../index.html">Home</a></li>
+					<li><a href="automatizados.html">Automatizados</a></li>
+					<li><a href="manuais.html">Manuais</a></li>
+					<li><a href="performance.html">Performance</a></li>
+					<li><a href="perfil.html">Especialista QA</a></li>
+				</ul>
+			</nav>
 		</div>
+	</header>
+
+	<!-- ========================= HERO ARTIGO ========================= -->
+
+	<section class="hero article-hero">
+
+		<div class="container">
+
+			<span class="badge">
+				Automação de Testes
+			</span>
+
+			<h1>
+				Cypress:
+				<span>Automação moderna para aplicações Web</span>
+			</h1>
+
+			<p>
+				O Cypress é uma das ferramentas mais utilizadas atualmente para
+				automação de testes em aplicações web modernas. Sua arquitetura
+				diferenciada, facilidade de uso e recursos avançados de depuração
+				permitem que equipes de QA criem testes mais confiáveis, rápidos
+				e integrados ao processo de desenvolvimento.
+			</p>
 
 		</div>
 
-	<!-- Scripts -->
+	</section>
 
-		<script src="../assets/js/jquery.min.js"></script>
-		<script src="../assets/js/jquery.dropotron.min.js"></script>
-		<script src="../assets/js/browser.min.js"></script>
-		<script src="../assets/js/breakpoints.min.js"></script>
-		<script src="../assets/js/util.js"></script>
-		<script src="../assets/js/main.js"></script>
+
+	<!-- ========================= CONTEÚDO ========================= -->
+
+	<section class="article-layout">
+
+		<aside class="article-sidebar">
+
+			<h3>Neste artigo</h3>
+
+			<ul>
+				<li><a href="#introducao">O que é o Cypress</a></li>
+				<li><a href="#caracteristicas">Características</a></li>
+				<li><a href="#beneficios">Benefícios</a></li>
+				<li><a href="#comecar">Como começar com o Cypress</a></li>
+				<li><a href="#conclusao">Conclusão</a></li>
+			</ul>
+
+		</aside>
+
+		<article class="article-content">
+
+			<header class="article-header">
+
+				<span class="article-category">
+					Ferramentas de Automação
+				</span>
+
+
+				<h1>
+					Cypress: características, benefícios e boas práticas
+				</h1>
+
+
+				<p class="article-subtitle">
+
+					A automação de testes tornou-se essencial para garantir qualidade
+					em aplicações web cada vez mais complexas.
+
+					O Cypress apresenta uma abordagem moderna para testes end-to-end,
+					permitindo validar funcionalidades, reduzir falhas e acelerar
+					o ciclo de desenvolvimento.
+
+				</p>
+
+
+				<div class="article-meta">
+
+					<span>
+						<i class="fa-solid fa-user"></i>
+						Ricardo Fahham
+					</span>
+
+					<span>
+						<i class="fa-solid fa-clock"></i>
+						8 min de leitura
+					</span>
+
+					<span>
+						<i class="fa-solid fa-calendar"></i>
+						Julho 2026
+					</span>
+
+				</div>
+
+
+				<div class="article-tags">
+
+					<span>#Cypress</span>
+					<span>#Automação</span>
+					<span>#QA</span>
+					<span>#E2E</span>
+
+				</div>
+
+
+			</header>
+
+			<!-- Início Perfil QA -->
+
+			<section id="introducao" class="article-intro">
+
+
+				<h2>
+					O que é o Cypress?
+				</h2>
+
+
+				<p>
+
+					Cypress é uma ferramenta open source criada para automação
+					de testes em aplicações web.
+
+					Diferente de ferramentas tradicionais que dependem de uma
+					comunicação externa com o navegador, o Cypress executa os testes
+					diretamente dentro do próprio ambiente do navegador, proporcionando
+					maior controle, velocidade e facilidade de depuração.
+
+				</p>
+
+
+				<p>
+
+					A ferramenta é amplamente utilizada para testes end-to-end,
+					permitindo validar fluxos completos da aplicação, desde a interação
+					do usuário até a comunicação com APIs e componentes internos.
+
+				</p>
+
+
+
+				<div class="highlight-box">
+
+
+					<h3>
+						Cypress aproxima desenvolvimento e qualidade
+					</h3>
+
+
+					<p>
+
+						Sua arquitetura permite que desenvolvedores e profissionais de QA
+						criem testes mais próximos da experiência real do usuário,
+						reduzindo problemas e aumentando a confiança nas entregas.
+
+					</p>
+
+
+				</div>
+
+
+			</section>
+
+			<!-- Fim Perfil QA -->
+
+			<!-- Início Habilidades -->
+
+			<section id="caracteristicas" class="comparison-section benefits-section">
+
+
+				<h2>
+					Principais Características do Cypress
+				</h2>
+
+
+				<p class="section-intro">
+
+					O Cypress possui recursos que simplificam a criação,
+					execução e manutenção de testes automatizados,
+					tornando o processo mais eficiente para equipes modernas.
+
+				</p>
+
+
+
+				<div class="benefits-grid">
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-window-maximize"></i>
+
+						</div>
+
+
+						<h3>
+							Execução no Navegador
+						</h3>
+
+
+						<p>
+
+							O Cypress executa os testes dentro do próprio navegador,
+							eliminando camadas externas de comunicação e tornando
+							os testes mais rápidos e confiáveis.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Arquitetura moderna
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-bug"></i>
+
+						</div>
+
+
+						<h3>
+							Depuração Visual
+						</h3>
+
+
+						<p>
+
+							A interface do Cypress permite acompanhar os testes em tempo real,
+							visualizar estados da aplicação e identificar rapidamente
+							a origem dos problemas.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Debug simplificado
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-code"></i>
+
+						</div>
+
+
+						<h3>
+							API Simples
+						</h3>
+
+
+						<p>
+
+							Com comandos intuitivos como cy.visit(), cy.get()
+							e cy.click(), a criação de testes se torna mais rápida
+							e fácil de manter.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Fácil implementação
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-bolt"></i>
+
+						</div>
+
+
+						<h3>
+							Execução Rápida
+						</h3>
+
+
+						<p>
+
+							Sua arquitetura permite feedback rápido durante o desenvolvimento,
+							ajudando equipes a encontrar problemas antes da publicação.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Alta produtividade
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-globe"></i>
+
+						</div>
+
+
+						<h3>
+							Testes End-to-End
+						</h3>
+
+
+						<p>
+
+							Permite validar jornadas completas do usuário,
+							simulando ações reais dentro da aplicação.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Validação completa
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-network-wired"></i>
+
+						</div>
+
+
+						<h3>
+							Mocking e Stubbing
+						</h3>
+
+
+						<p>
+
+							Possibilita controlar respostas de APIs e simular diferentes
+							cenários sem depender de serviços externos.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Controle de cenários
+						</span>
+
+
+					</div>
+
+
+				</div>
+
+
+			</section>
+
+			<!-- Fim Habilidades -->
+
+			<!-- Início Benefícios -->
+
+			<section id="beneficios" class="article-section">
+
+
+				<h2>
+					Benefícios do Cypress
+				</h2>
+
+
+				<div class="testing-grid">
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-gears"></i>
+
+						</div>
+
+
+						<h3>
+							Configuração Simplificada
+						</h3>
+
+
+						<p>
+
+							O Cypress possui uma configuração inicial simples,
+							permitindo que equipes iniciem rapidamente seus projetos
+							de automação.
+
+						</p>
+
+
+						<span class="testing-level">
+							Produtividade
+						</span>
+
+					</div>
+
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-clock"></i>
+
+						</div>
+
+
+						<h3>
+							Feedback Rápido
+						</h3>
+
+
+						<p>
+
+							A execução visual dos testes facilita a identificação
+							de falhas e reduz o tempo necessário para investigação.
+
+						</p>
+
+
+						<span class="testing-level">
+							Agilidade
+						</span>
+
+					</div>
+
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-repeat"></i>
+
+						</div>
+
+
+						<h3>
+							Maior Confiabilidade
+						</h3>
+
+
+						<p>
+
+							Testes automatizados reduzem erros manuais e garantem
+							validações consistentes durante todo o ciclo do software.
+
+						</p>
+
+
+						<span class="testing-level">
+							Qualidade contínua
+						</span>
+
+					</div>
+
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-code-branch"></i>
+
+						</div>
+
+
+						<h3>
+							Integração CI/CD
+						</h3>
+
+
+						<p>
+
+							O Cypress pode ser executado automaticamente em pipelines,
+							garantindo validações constantes antes das entregas.
+
+						</p>
+
+
+						<span class="testing-level">
+							DevOps
+						</span>
+
+					</div>
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-plug"></i>
+						</div>
+
+						<h3>Integração com APIs</h3>
+
+						<p>
+							O Cypress permite interceptar requisições HTTP,
+							validar respostas e simular cenários utilizando
+							recursos de mocking e stubbing.
+						</p>
+
+						<span class="testing-level">
+							Testes mais controlados
+						</span>
+
+					</div>
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-users"></i>
+						</div>
+
+						<h3>Comunidade Ativa</h3>
+
+						<p>
+							Possui ampla documentação, exemplos e uma comunidade
+							bastante ativa, facilitando o aprendizado e a resolução
+							de problemas.
+						</p>
+
+						<span class="testing-level">
+							Grande ecossistema
+						</span>
+
+					</div>
+
+
+				</div>
+
+
+			</section>
+
+
+			<!-- Fim Benefícios -->
+
+
+<!-- Início Como Começar -->
+
+<section id="comecar" class="article-section testing-types-section">
+
+    <h2>
+        Como começar com o Cypress
+    </h2>
+
+    <p class="section-intro">
+
+        O Cypress foi desenvolvido para simplificar a automação de testes
+        em aplicações web. Com poucos passos é possível configurar o ambiente,
+        criar os primeiros cenários e integrar os testes ao fluxo de
+        desenvolvimento da equipe.
+
+    </p>
+
+
+    <div class="testing-grid">
+
+        <!-- INSTALAÇÃO -->
+
+        <div class="testing-card">
+
+            <div class="testing-icon">
+                <i class="fa-solid fa-download"></i>
+            </div>
+
+            <h3>
+                Instalação
+            </h3>
+
+            <p>
+
+                O Cypress é instalado através do Node.js utilizando o npm ou yarn.
+                Em poucos minutos o ambiente está preparado para criação dos testes.
+
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Pré-requisito:</strong>
+                    Node.js instalado.
+                </li>
+
+                <li>
+                    <strong>Comando:</strong>
+                    <code>npm install cypress --save-dev</code>
+                </li>
+
+                <li>
+                    <strong>Objetivo:</strong>
+                    Configurar rapidamente o ambiente de testes.
+                </li>
+
+            </ul>
+
+            <span class="testing-level">
+                Configuração inicial
+            </span>
+
+        </div>
+
+
+
+        <!-- ESTRUTURA -->
+
+        <div class="testing-card">
+
+            <div class="testing-icon">
+                <i class="fa-solid fa-folder-tree"></i>
+            </div>
+
+            <h3>
+                Estrutura do Projeto
+            </h3>
+
+            <p>
+
+                O Cypress organiza automaticamente arquivos de testes,
+                fixtures, comandos personalizados e configurações,
+                facilitando a manutenção do projeto.
+
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Pastas:</strong>
+                    e2e, fixtures, support e downloads.
+                </li>
+
+                <li>
+                    <strong>Organização:</strong>
+                    Separação entre testes e recursos auxiliares.
+                </li>
+
+                <li>
+                    <strong>Benefício:</strong>
+                    Projeto limpo e escalável.
+                </li>
+
+            </ul>
+
+            <span class="testing-level">
+                Organização dos testes
+            </span>
+
+        </div>
+
+
+
+        <!-- PRIMEIRO TESTE -->
+
+        <div class="testing-card">
+
+            <div class="testing-icon">
+                <i class="fa-solid fa-vial-circle-check"></i>
+            </div>
+
+            <h3>
+                Primeiro Teste
+            </h3>
+
+            <p>
+
+                Os testes são escritos em JavaScript ou TypeScript utilizando
+                uma API simples e intuitiva para simular ações do usuário.
+
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Comandos:</strong>
+                    cy.visit(), cy.get() e cy.click().
+                </li>
+
+                <li>
+                    <strong>Objetivo:</strong>
+                    Validar funcionalidades da aplicação.
+                </li>
+
+                <li>
+                    <strong>Resultado:</strong>
+                    Automação de cenários reais.
+                </li>
+
+            </ul>
+
+            <span class="testing-level">
+                Primeira automação
+            </span>
+
+        </div>
+
+
+
+        <!-- EXECUÇÃO -->
+
+        <div class="testing-card">
+
+            <div class="testing-icon">
+                <i class="fa-solid fa-play"></i>
+            </div>
+
+            <h3>
+                Execução dos Testes
+            </h3>
+
+            <p>
+
+                Os testes podem ser executados em modo gráfico para desenvolvimento
+                ou em modo headless para pipelines automatizados.
+
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Modo gráfico:</strong>
+                    npx cypress open
+                </li>
+
+                <li>
+                    <strong>Modo headless:</strong>
+                    npx cypress run
+                </li>
+
+                <li>
+                    <strong>Benefício:</strong>
+                    Execução rápida e consistente.
+                </li>
+
+            </ul>
+
+            <span class="testing-level">
+                Desenvolvimento e produção
+            </span>
+
+        </div>
+
+
+
+        <!-- RELATÓRIOS -->
+
+        <div class="testing-card">
+
+            <div class="testing-icon">
+                <i class="fa-solid fa-chart-column"></i>
+            </div>
+
+            <h3>
+                Relatórios e Evidências
+            </h3>
+
+            <p>
+
+                O Cypress registra logs detalhados e permite gerar screenshots
+                e vídeos durante a execução dos testes, facilitando a análise
+                de falhas.
+
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Recursos:</strong>
+                    Logs, screenshots e vídeos.
+                </li>
+
+                <li>
+                    <strong>Uso:</strong>
+                    Investigação de erros.
+                </li>
+
+                <li>
+                    <strong>Benefício:</strong>
+                    Maior rastreabilidade.
+                </li>
+
+            </ul>
+
+            <span class="testing-level">
+                Evidências automáticas
+            </span>
+
+        </div>
+
+
+
+        <!-- CI/CD -->
+
+        <div class="testing-card">
+
+            <div class="testing-icon">
+                <i class="fa-solid fa-code-branch"></i>
+            </div>
+
+            <h3>
+                Integração CI/CD
+            </h3>
+
+            <p>
+
+                O Cypress integra-se facilmente com pipelines de integração
+                contínua, permitindo que os testes sejam executados
+                automaticamente a cada alteração no código.
+
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Integrações:</strong>
+                    GitHub Actions, GitLab CI, Jenkins e Azure DevOps.
+                </li>
+
+                <li>
+                    <strong>Objetivo:</strong>
+                    Garantir qualidade contínua.
+                </li>
+
+                <li>
+                    <strong>Benefício:</strong>
+                    Feedback rápido para toda a equipe.
+                </li>
+
+            </ul>
+
+            <span class="testing-level">
+                Automação contínua
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="highlight-box">
+
+        <h3>
+            Aprender Cypress é um excelente passo para quem trabalha com QA
+        </h3>
+
+        <p>
+
+            Com uma curva de aprendizado acessível, documentação completa e uma
+            comunidade ativa, o Cypress tornou-se uma das principais ferramentas
+            de automação de testes para aplicações web. Dominar seus recursos
+            permite criar testes confiáveis, acelerar entregas e contribuir para
+            o desenvolvimento de softwares com maior qualidade.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Fim Como Começar -->
+
+			<!-- Início Conclusão -->
+			<section id="conclusao" class="article-section">
+
+
+				<h2>
+					Conclusão
+				</h2>
+
+
+				<p>
+
+					O Cypress representa uma evolução na forma como equipes de QA
+					automatizam testes de aplicações web.
+
+					Sua arquitetura moderna, facilidade de uso e recursos de
+					depuração tornam a ferramenta uma excelente escolha para
+					garantir qualidade em projetos digitais.
+
+				</p>
+
+
+
+				<p>
+
+					Mais do que executar testes automaticamente, o Cypress ajuda
+					equipes a criar processos mais confiáveis, reduzir riscos
+					e entregar funcionalidades com maior segurança.
+
+				</p>
+
+
+
+				<p>
+
+					Em ambientes modernos de desenvolvimento, o Cypress trabalha
+					junto com práticas de integração contínua, testes manuais
+					e outras estratégias de qualidade, formando uma abordagem
+					completa para engenharia de software.
+
+				</p>
+
+
+
+				<div class="highlight-box">
+
+
+					<h3>
+						Automação eficiente depende de estratégia
+					</h3>
+
+
+					<p>
+
+						Ferramentas como Cypress aumentam a velocidade dos testes,
+						mas o verdadeiro valor está na capacidade do profissional
+						de QA em criar cenários inteligentes, identificar riscos
+						e garantir que o software entregue uma boa experiência
+						ao usuário.
+
+					</p>
+
+
+				</div>
+
+			</section> <!-- conclusão -->
+
+		</article>
+
+	</section> <!-- article-layout -->
+
+	<!-- ========================= CTA ========================= -->
+
+	<section class="cta">
+
+
+		<div class="container">
+
+			<h2>Continue aprendendo sobre automação de testes</h2>
+
+			<p>
+				Explore outros conteúdos sobre ferramentas, frameworks
+				e boas práticas utilizadas por profissionais de QA
+				para construir aplicações com mais qualidade.
+			</p>
+
+
+
+			<a href="../index.html" class="btn-primary">
+				Voltar ao Portal
+			</a>
+
+		</div>
+
+	</section>
+
+	<!-- ========================= FOOTER ========================= -->
+
+	<footer>
+
+		<div class="container footer-grid">
+
+
+			<div>
+				<h3>Hora do QA</h3>
+
+				<p>
+					Portal dedicado a compartilhar conhecimento
+					sobre Quality Assurance, automação e tecnologia
+				</p>
+
+			</div>
+
+			<div>
+
+				<h3>Conteúdos</h3>
+
+				<ul>
+
+					<li>
+
+						<a href="automatizados.html">
+							Testes Automatizados
+						</a>
+
+					</li>
+
+
+					<li>
+
+						<a href="manuais.html">
+							Testes Manuais
+						</a>
+
+					</li>
+
+
+					<li>
+
+						<a href="performance.html">
+							Testes de Performance
+						</a>
+
+					</li>
+
+				</ul>
+
+			</div>
+
+			<div>
+
+				<h3>Comunidade</h3>
+
+				<div class="social">
+
+					<a href="https://www.youtube.com/@horadoqa">
+						<i class="fab fa-youtube"></i>
+					</a>
+
+
+					<a href="https://discord.com/invite/8h2HHdKPe5">
+						<i class="fab fa-discord"></i>
+					</a>
+
+				</div>
+			</div>
+
+		</div>
+
+		<div class="copyright">
+			© 2026 Hora do QA • Todos os direitos reservados.
+		</div>
+
+	</footer>
+
+	<!-- ========================= SCRIPTS ========================= -->
+
+	<script src="../assets/js/main.js"></script>
 
 </body>
+
 </html>

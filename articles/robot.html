@@ -1,159 +1,1067 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>Hora do QA</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="../assets/css/main.css" />
-	</head>
-	<body class="is-preload left-sidebar">
-		<div id="page-wrapper">
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-			<!-- Header -->
-				<div id="header-wrapper">
-					<header id="header" class="container">
+<head>
 
-						<!-- Logo -->
-						<div id="logo">
-							<h2>Hora do QA</h2>
-						</div>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Robot Framework | Hora do QA</title>
+	<link rel="icon" type="image/png" href="../assets/images/logo.png">
+	<meta name="description"
+		content="Aprenda o que é o Robot Framework, como funciona, seus principais recursos, vantagens e aplicações na automação de testes de software em projetos de Quality Assurance (QA).">
+	<link rel="stylesheet" href="../assets/css/style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+	<link rel="stylesheet" href="../assets/css/style.css">
+	<link rel="stylesheet" href="../assets/css/article.css">
 
-						<!-- Nav -->
-						<nav id="nav">
-							<ul>
-								<li class="current"><a href="../index.html">Home</a></li>
-								<li><a href="manuais.html">Testes Manuais</a></li>
-								<li><a href="performance.html">Testes de Performance</a></li>
-								<li><a href="perfil.html">Perfil do Especialista</a></li>
-							</ul>
-						</nav>
+</head>
 
-					</header>
-				</div>
+<body>
 
-			<!-- Main -->
-				<div id="main-wrapper">
-					<div class="container">
-						<div class="row gtr-200">
-							<div class="col-4 col-12-medium">
-								<div id="sidebar">
+	<!-- ========================= HEADER ========================= -->
 
-									<!-- Sidebar -->
-										<section>
-											<h3>ROBOT Framework</h3>
-											<p>Se você está procurando uma ferramenta de automação que ofereça robustez e facilidade de uso, o ROBOT Framework é definitivamente uma opção a ser considerada.</p>
-											<footer>
-												<a href="https://www.youtube.com/playlist?list=PLeE4t9Tme9VIPrx37F1EO0uk3vVweUZns" class="button icon solid fa-arrow-circle-right">Youtube</a>
-											</footer>
-										</section>
+	<header class="header">
 
-										<section>
-											<h3>Playlist</h3>
-											<ul class="style2">
-												<li><a href="https://youtu.be/Ua6KaBvAuWw">Conhecendo o Framework</a></li>
-												<li><a href="https://youtu.be/FYYM-84p_9c">Criando um keywords.resource com as informações do projeto e deixando o .robot mais objetivo</a></li>
-												<li><a href="https://youtu.be/XjqpGTHYyuI">Testando um site com elementos mais utilizados com o Robot Framework</a></li>
-												<li><a href="https://youtu.be/2tRcByJWOTc">Utilizando o Robot Framework para realizar uma pesquisa no Google</a></li>
-												<li><a href="https://youtu.be/fd3wd1IWycE">Utilizando o Robot Framework para baixar a planilha de resultados da Magazine Luiz</a></li>
-												<li><a href="https://youtu.be/URU9sh6ooi8">Utilizando o Robot Framework para acessar ao site pinterest e pesquisar por um elemento "Animals".</a></li>
-												<li><a href="https://youtu.be/7ymQ1lqmGh8">Utilizando o ROBOT Framework para criar uma conta no Globoplay</a></li>
-												<li><a href="https://youtu.be/QrT_YuTAgj0">Otimizando código Criar Conta no Globoplay</a></li>
-												<li><a href="https://youtu.be/G1-kVouHHRU">Utilizando  Robot Framework para simular uma compra na Amazon</a></li>
-												
-											</ul>
-										</section>
+		<div class="container">
 
-								</div>
-							</div>
-							<div class="col-8 col-12-medium imp-medium">
-								<div id="content">
 
-									<!-- Content -->
-										<article>
+			<a href="../index.html" class="logo">
 
-											<a href="#" class="image featured"><img src="../images/articles/robot.png" alt="Robot Framework" /></a>
+				<img src="../assets/images/logo.png" alt="Hora do QA">
 
-											<h2>Automatize Seus Testes com ROBOT Framework:</h2>
-											<h3>O Guia Completo para Iniciantes.</h3>
+				<span>Hora do QA</span>
 
-											<p>O ROBOT Framework é uma ferramenta de automação de testes muito poderosa e popular, conhecida por sua flexibilidade e extensibilidade. Vou ajudar você a elaborar um artigo sobre o ROBOT Framework que pode ser publicado. Vamos abordar sua introdução, características principais, casos de uso, e benefícios.</p>
+			</a>
 
-											<h3>Introdução</h3>
-											
-											<p>No mundo da automação de testes de software, a eficiência e a precisão são cruciais. O ROBOT Framework se destaca como uma ferramenta robusta e flexível para automação de testes, oferecendo uma abordagem acessível e poderosa para testar sistemas e aplicações. Este artigo explora o ROBOT Framework, suas principais características, casos de uso e como ele pode transformar sua estratégia de testes.</p>
-											
-											<h3>O que é o ROBOT Framework?</h3>
-											<p>O ROBOT Framework é uma ferramenta de automação de testes de código aberto que utiliza uma abordagem baseada em palavras-chave. Desenvolvido em Python, é uma estrutura de testes de aceitação e de aceitação baseada em comportamento (BDD) que é facilmente extensível e altamente configurável. Seu design permite que os testadores escrevam testes em uma linguagem natural, o que facilita a leitura e a manutenção dos scripts de teste.</p>
-
-											<h3>Principais Características do ROBOT Framework</h3>
-											<ol>
-												<li><strong>Abordagem Baseada em Palavras-chave:</strong> Os testes são escritos usando palavras-chave que descrevem ações e verificações. Isso torna os scripts de teste mais legíveis e compreensíveis, mesmo para quem não é especialista em programação.</li>
-												<li><strong>Extensibilidade:</strong> O ROBOT Framework suporta a criação de bibliotecas personalizadas. Os usuários podem estender a funcionalidade da ferramenta para se adequar a necessidades específicas, integrando novas bibliotecas ou utilizando bibliotecas existentes.</li>
-												<li><strong>Compatibilidade com Diversas Tecnologias:</strong> A ferramenta é compatível com uma ampla gama de tecnologias e plataformas, incluindo aplicações web, APIs, e interfaces de linha de comando. Isso a torna uma escolha versátil para diferentes cenários de teste.</li>
-												<li><strong>Relatórios e Logs Detalhados:</strong> O ROBOT Framework gera relatórios e logs detalhados que ajudam na análise dos resultados dos testes. Esses relatórios são úteis para identificar falhas e entender o comportamento dos testes.</li>
-												<li><strong>Facilidade de Uso:</strong> Com sua sintaxe simples e orientada a palavras-chave, o ROBOT Framework é acessível para testadores com diversos níveis de experiência, desde iniciantes até especialistas.</li>
-											</ol>
-
-											<h3>Casos de Uso</h3>
-											<ol>
-												<li><strong>Testes de Aplicações Web:</strong> O ROBOT Framework é frequentemente usado para automação de testes de aplicações web, aproveitando bibliotecas como SeleniumLibrary para interagir com a interface do usuário e validar funcionalidades.</li>
-												<li><strong>Testes de APIs:</strong> Para testes de serviços web e APIs, o ROBOT Framework pode ser utilizado em conjunto com a RequestsLibrary, permitindo verificar a integridade e o desempenho das APIs.</li>
-												<li><strong>Testes de Interface de Linha de Comando:</strong> O ROBOT Framework também é adequado para testar aplicações que operam por meio de uma linha de comando, utilizando bibliotecas especializadas para interação e verificação.</li>
-											</ol>
-
-											<h3>Benefícios do ROBOT Framework</h3>
-											<ol>
-												<li><strong>Aumento da Produtividade:</strong> A abordagem baseada em palavras-chave e a criação de testes reutilizáveis ajudam a acelerar o desenvolvimento e a manutenção de testes, aumentando a produtividade da equipe de QA.</li>
-												<li><strong>Redução de Erros:</strong> A legibilidade dos scripts de teste reduz a probabilidade de erros e facilita a colaboração entre desenvolvedores e testadores.</li>
-												<li><strong>Flexibilidade e Escalabilidade:</strong> A capacidade de personalizar e estender a funcionalidade do ROBOT Framework permite que ele se adapte às necessidades de projetos de diferentes tamanhos e complexidades.</li>												
-												<li><strong>Comunidade Ativa e Suporte:</strong> Como uma ferramenta de código aberto, o ROBOT Framework conta com uma comunidade ativa que contribui para o desenvolvimento de novas funcionalidades e oferece suporte por meio de fóruns e documentações.</li>
-											</ol>
-											<h3>Conclusão</h3>
-											<p>O ROBOT Framework é uma escolha poderosa para automação de testes, oferecendo uma combinação única de simplicidade, flexibilidade e extensibilidade. Sua abordagem baseada em palavras-chave e compatibilidade com diversas tecnologias tornam-no uma ferramenta valiosa para equipes de QA que buscam eficiência e eficácia em seus processos de teste. Ao adotar o ROBOT Framework, você pode transformar sua estratégia de testes e garantir que seu software atenda aos padrões de qualidade mais elevados.</p>
-											
-										</article>
-
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-
-			<!-- Footer -->
-		<div id="footer-wrapper">
-			<footer id="footer" class="container">
-				<div class="row">
-					<div class="col-12">
-						<div id="copyright">
-							<section class="widget contact last">
-								<h3>Nossos Canais</h3>
-								<ul>
-									<li><a href="https://www.youtube.com/@horadoqa" class="icon brands fa-youtube"><span
-												class="label">Pinterest</span></a></li>
-									<li><a href="https://discord.gg/eAECuDbt" class="icon brands fa-discord"><span
-												class="label">Twitter</span></a></li>
-								</ul>
-							</section>
-							<ul class="menu">
-								<li>&copy; Todos os direitos reservados</li>
-								<li>Design: Ricardo Fahham</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-			</footer>
+			<nav>
+				<ul>
+					<li><a href="../index.html">Home</a></li>
+					<li><a href="automatizados.html">Automatizados</a></li>
+					<li><a href="manuais.html">Manuais</a></li>
+					<li><a href="performance.html">Performance</a></li>
+					<li><a href="perfil.html">Especialista QA</a></li>
+				</ul>
+			</nav>
 		</div>
+	</header>
+
+	<!-- ========================= HERO ARTIGO ========================= -->
+
+	<section class="hero article-hero">
+
+		<div class="container">
+
+			<span class="badge">
+				Automação de Testes
+			</span>
+
+			<h1>Robot Framework <span>Automação moderna para aplicações Web</span></h1>
+
+			<p>
+				O Robot Framework é uma ferramenta de automação de testes open source que permite a criação de testes automatizados para diversas aplicações. Sua arquitetura baseada em palavras-chave e sua linguagem simples facilitam a escrita e manutenção dos testes.
+			</p>
 
 		</div>
 
-	<!-- Scripts -->
+	</section>
 
-		<script src="../assets/js/jquery.min.js"></script>
-		<script src="../assets/js/jquery.dropotron.min.js"></script>
-		<script src="../assets/js/browser.min.js"></script>
-		<script src="../assets/js/breakpoints.min.js"></script>
-		<script src="../assets/js/util.js"></script>
-		<script src="../assets/js/main.js"></script>
+
+	<!-- ========================= CONTEÚDO ========================= -->
+
+	<section class="article-layout">
+
+		<aside class="article-sidebar">
+
+			<h3>Neste artigo</h3>
+
+			<ul>
+				<li><a href="#introducao">O que é?</a></li>
+				<li><a href="#caracteristicas">Características</a></li>
+				<li><a href="#beneficios">Benefícios</a></li>
+				<li><a href="#comecar">Como começar?</a></li>
+				<li><a href="#conclusao">Conclusão</a></li>
+			</ul>
+
+		</aside>
+
+		<article class="article-content">
+
+			<header class="article-header">
+
+				<span class="article-category">
+					Ferramentas de Automação
+				</span>
+
+
+				<h1>
+					Robot Framework: características, benefícios e boas práticas
+				</h1>
+
+
+				<p class="article-subtitle">
+
+					A automação de testes tornou-se essencial para garantir qualidade
+					em aplicações web cada vez mais complexas.
+
+					O Robot Framework apresenta uma abordagem moderna para testes end-to-end,
+					permitindo validar funcionalidades, reduzir falhas e acelerar
+					o ciclo de desenvolvimento.
+
+				</p>
+
+
+				<div class="article-meta">
+
+					<span>
+						<i class="fa-solid fa-user"></i>
+						Ricardo Fahham
+					</span>
+
+					<span>
+						<i class="fa-solid fa-clock"></i>
+						8 min de leitura
+					</span>
+
+					<span>
+						<i class="fa-solid fa-calendar"></i>
+						Julho 2026
+					</span>
+
+				</div>
+
+
+				<div class="article-tags">
+
+					<span>#Robot Framework</span>
+					<span>#Automação</span>
+					<span>#QA</span>
+					<span>#E2E</span>
+					<span>#Testes</span>
+				</div>
+
+
+			</header>
+
+			<!-- Início Introdução -->
+
+			<section id="introducao" class="article-intro">
+
+
+				<h2>
+					O que é o Robot Framework?
+				</h2>
+
+
+				<p>
+
+					O Robot Framework é uma ferramenta de automação de testes open source que permite a criação de testes automatizados para diversas aplicações.
+					Sua arquitetura baseada em palavras-chave e sua linguagem simples facilitam a escrita e manutenção dos testes.
+
+				</p>
+
+
+				<p>
+
+					A ferramenta é amplamente utilizada para testes end-to-end,
+					permitindo validar fluxos completos da aplicação, desde a interação
+					do usuário até a comunicação com APIs e componentes internos.
+
+				</p>
+
+
+
+				<div class="highlight-box">
+
+
+					<h3>
+						Robot Framework aproxima desenvolvimento e qualidade
+					</h3>
+
+
+					<p>
+
+						Sua arquitetura permite que desenvolvedores e profissionais de QA
+						criem testes mais próximos da experiência real do usuário,
+						reduzindo problemas e aumentando a confiança nas entregas.
+
+					</p>
+
+
+				</div>
+
+
+			</section>
+
+			<!-- Fim Introdução -->
+
+			<!-- Início Características -->
+
+			<section id="caracteristicas" class="comparison-section benefits-section">
+
+
+				<h2>
+					Principais Características do Robot Framework
+				</h2>
+
+
+				<p class="section-intro">
+
+					O Robot Framework possui recursos que simplificam a criação,
+					execução e manutenção de testes automatizados,
+					tornando o processo mais eficiente para equipes modernas.
+
+				</p>
+
+
+
+				<div class="benefits-grid">
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-window-maximize"></i>
+
+						</div>
+
+
+						<h3>
+							Execução no Navegador
+						</h3>
+
+
+						<p>
+
+							O Robot Framework executa os testes dentro do próprio navegador,
+							eliminando camadas externas de comunicação e tornando
+							os testes mais rápidos e confiáveis.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Arquitetura moderna
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-bug"></i>
+
+						</div>
+
+
+						<h3>
+							Depuração Visual
+						</h3>
+
+
+						<p>
+							A interface do Robot Framework permite acompanhar os testes em tempo real, visualizar estados da aplicação e identificar rapidamentea origem dos problemas.
+						</p>
+
+
+						<span class="benefit-tag">
+							Debug simplificado
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-code"></i>
+
+						</div>
+
+
+						<h3>
+							API Simples
+						</h3>
+
+
+						<p>
+
+							Os testes são escritos em Python utilizando uma API intuitiva,
+							permitindo simular ações do usuário e validar respostas da aplicação
+							de forma clara e objetiva.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Fácil implementação
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-bolt"></i>
+
+						</div>
+
+
+						<h3>
+							Execução Rápida
+						</h3>
+
+
+						<p>
+
+							Sua arquitetura permite feedback rápido durante o desenvolvimento,
+							ajudando equipes a encontrar problemas antes da publicação.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Alta produtividade
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-globe"></i>
+
+						</div>
+
+
+						<h3>
+							Testes End-to-End
+						</h3>
+
+
+						<p>
+
+							O Robot Framework é ideal para testes end-to-end, permitindo validar
+							fluxos completos da aplicação, desde a interação do usuário até
+							a comunicação com APIs e componentes internos.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Validação completa
+						</span>
+
+
+					</div>
+
+
+
+					<div class="benefit-card">
+
+
+						<div class="benefit-icon">
+
+							<i class="fa-solid fa-network-wired"></i>
+
+						</div>
+
+
+						<h3>
+							Mocking e Stubbing
+						</h3>
+
+
+						<p>
+
+							O Robot Framework permite interceptar requisições HTTP,
+							validar respostas e simular cenários utilizando
+							recursos de mocking e stubbing.
+
+						</p>
+
+
+						<span class="benefit-tag">
+							Controle de cenários
+						</span>
+
+
+					</div>
+
+
+
+				</div>
+
+
+			</section>
+
+
+			<!-- Fim Benefícios -->
+
+
+
+			
+			<!-- Início Benefícios -->
+
+			<section id="beneficios" class="article-section">
+
+
+				<h2>
+					Benefícios do Robot Framework
+				</h2>
+
+
+				<div class="testing-grid">
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-gears"></i>
+
+						</div>
+
+
+						<h3>
+							Configuração Simplificada
+						</h3>
+
+
+						<p>
+
+							O Robot Framework possui uma configuração inicial simples,
+							permitindo que equipes iniciem rapidamente seus projetos
+							de automação.
+
+						</p>
+
+
+						<span class="testing-level">
+							Produtividade
+						</span>
+
+					</div>
+
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-clock"></i>
+
+						</div>
+
+
+						<h3>
+							Feedback Rápido
+						</h3>
+
+
+						<p>
+
+							A execução visual dos testes facilita a identificação
+							de falhas e reduz o tempo necessário para investigação.
+
+						</p>
+
+
+						<span class="testing-level">
+							Agilidade
+						</span>
+
+					</div>
+
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-repeat"></i>
+
+						</div>
+
+
+						<h3>
+							Maior Confiabilidade
+						</h3>
+
+
+						<p>
+							Testes automatizados reduzem erros manuais e garantem
+							validações consistentes durante todo o ciclo do software.
+						</p>
+
+
+						<span class="testing-level">
+							Qualidade contínua
+						</span>
+
+					</div>
+
+
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+
+							<i class="fa-solid fa-code-branch"></i>
+
+						</div>
+
+
+						<h3>
+							Integração CI/CD
+						</h3>
+
+
+						<p>
+
+							O Robot Framework pode ser executado automaticamente em pipelines,
+							garantindo validações constantes antes das entregas.
+
+						</p>
+
+
+						<span class="testing-level">
+							DevOps
+						</span>
+
+					</div>
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-plug"></i>
+						</div>
+
+						<h3>Integração com APIs</h3>
+
+						<p>
+							O Robot Framework permite interceptar requisições HTTP,
+							validar respostas e simular cenários utilizando
+							recursos de mocking e stubbing.
+						</p>
+
+						<span class="testing-level">
+							Testes mais controlados
+						</span>
+
+					</div>
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-users"></i>
+						</div>
+
+						<h3>Comunidade Ativa</h3>
+
+						<p>
+							Possui ampla documentação, exemplos e uma comunidade
+							bastante ativa, facilitando o aprendizado e a resolução
+							de problemas.
+						</p>
+
+						<span class="testing-level">
+							Grande ecossistema
+						</span>
+
+					</div>
+
+
+				</div>
+
+
+			</section>
+
+
+			<!-- Fim Benefícios -->
+
+
+			<!-- Início Como Começar -->
+
+			<section id="comecar" class="article-section testing-types-section">
+
+				<h2>
+					Como começar com o Robot Framework
+				</h2>
+
+				<p class="section-intro">
+
+					O Robot Framework foi desenvolvido para simplificar a automação de testes
+					em aplicações web. Com poucos passos é possível configurar o ambiente,
+					criar os primeiros cenários e integrar os testes ao fluxo de
+					desenvolvimento da equipe.
+
+				</p>
+
+
+				<div class="testing-grid">
+
+					<!-- INSTALAÇÃO -->
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-download"></i>
+						</div>
+
+						<h3>
+							Instalação
+						</h3>
+
+						<p>
+
+							O Robot Framework é instalado através do Python utilizando o pip.
+							Em poucos minutos o ambiente está preparado para criação dos testes.
+
+						</p>
+
+						<ul>
+
+							<li>
+								<strong>Pré-requisito:</strong>
+								Python instalado.
+							</li>
+
+							<li>
+								<strong>Comando:</strong>
+								<code>pip install robotframework</code>
+							</li>
+
+							<li>
+								<strong>Objetivo:</strong>
+								Configurar rapidamente o ambiente de testes.
+							</li>
+
+						</ul>
+
+						<span class="testing-level">
+							Configuração inicial
+						</span>
+
+					</div>
+
+
+
+					<!-- ESTRUTURA -->
+
+					
+
+
+
+					<!-- PRIMEIRO TESTE -->
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-vial-circle-check"></i>
+						</div>
+
+						<h3>
+							Primeiro Teste
+						</h3>
+
+						<p>
+
+							Os testes são escritos em Python utilizando
+							uma API simples e intuitiva para simular ações do usuário.
+
+						</p>
+
+						<ul>
+
+							<li>
+								<strong>Comandos:</strong>
+								robot <code>meu_teste.robot</code>
+							</li>
+
+							<li>
+								<strong>Objetivo:</strong>
+								Validar funcionalidades da aplicação.
+							</li>
+
+							<li>
+								<strong>Resultado:</strong>
+								Automação de cenários reais.
+							</li>
+
+						</ul>
+
+						<span class="testing-level">
+							Primeira automação
+						</span>
+
+					</div>
+
+
+
+					<!-- EXECUÇÃO -->
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-play"></i>
+						</div>
+
+						<h3>
+							Execução dos Testes
+						</h3>
+
+						<p>
+
+							Os testes podem ser executados em modo gráfico para desenvolvimento
+							ou em modo headless para pipelines automatizados.
+
+						</p>
+
+						<ul>
+
+							<li>
+								<strong>Modo gráfico:</strong>
+								<code>robot meu_teste.robot</code>
+							</li>
+
+							<li>
+								<strong>Modo headless:</strong>
+								<code>robot meu_teste.robot</code>
+							</li>
+
+							<li>
+								<strong>Benefício:</strong>
+								Execução rápida e consistente.
+							</li>
+
+						</ul>
+
+						<span class="testing-level">
+							Desenvolvimento e produção
+						</span>
+
+					</div>
+
+
+					<!-- RELATÓRIOS -->
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-chart-column"></i>
+						</div>
+
+						<h3>
+							Relatórios e Evidências
+						</h3>
+
+						<p>
+
+							O Robot Framework registra logs detalhados e permite gerar relatórios
+							completos durante a execução dos testes, facilitando a análise
+							de falhas.
+
+						</p>
+
+						<ul>
+
+							<li>
+								<strong>Recursos:</strong>
+								Logs, relatórios e evidências.
+							</li>
+
+							<li>
+								<strong>Uso:</strong>
+								Investigação de erros.
+							</li>
+
+							<li>
+								<strong>Benefício:</strong>
+								Maior rastreabilidade.
+							</li>
+
+						</ul>
+
+						<span class="testing-level">
+							Evidências e rastreabilidade
+						</span>
+
+					</div>
+
+
+
+					<!-- CI/CD -->
+
+					<div class="testing-card">
+
+						<div class="testing-icon">
+							<i class="fa-solid fa-code-branch"></i>
+						</div>
+
+						<h3>
+							Integração CI/CD
+						</h3>
+
+						<p>
+
+							O Robot Framework integra-se facilmente com pipelines de integração
+							contínua, permitindo que os testes sejam executados
+							automaticamente a cada alteração no código.
+
+						</p>
+
+						<ul>
+
+							<li>
+								<strong>Integrações:</strong>
+								GitHub Actions, GitLab CI, Jenkins e Azure DevOps.
+							</li>
+
+							<li>
+								<strong>Objetivo:</strong>
+								Garantir qualidade contínua.
+							</li>
+
+							<li>
+								<strong>Benefício:</strong>
+								Feedback rápido para toda a equipe.
+							</li>
+
+						</ul>
+
+						<span class="testing-level">
+							Automação contínua
+						</span>
+
+					</div>
+
+				</div>
+
+
+
+				<div class="highlight-box">
+
+					<h3>
+						Aprender Robot Framework é um excelente passo para quem trabalha com QA
+					</h3>
+
+					<p>
+
+						Com uma curva de aprendizado acessível, documentação completa e uma
+						comunidade ativa, o Robot Framework tornou-se uma das principais ferramentas
+						de automação de testes para aplicações web. Dominar seus recursos
+						permite criar testes confiáveis, acelerar entregas e contribuir para
+						o desenvolvimento de softwares com maior qualidade.
+
+					</p>
+
+				</div>
+
+			</section>
+
+			<!-- Fim Como Começar -->
+
+			<!-- Início Conclusão -->
+			<section id="conclusao" class="article-section">
+
+
+				<h2>
+					Conclusão
+				</h2>
+
+
+				<p>
+
+					O Robot Framework representa uma evolução na forma como equipes de QA
+					automatizam testes de aplicações web.
+
+					Sua arquitetura moderna, facilidade de uso e recursos de
+					depuração tornam a ferramenta uma excelente escolha para
+					garantir qualidade em projetos digitais.
+
+				</p>
+
+
+
+				<p>
+
+					Mais do que executar testes automaticamente, o Robot Framework ajuda
+					equipes a criar processos mais confiáveis, reduzir riscos
+					e entregar funcionalidades com maior segurança.
+
+				</p>
+
+
+
+				<p>
+
+					Em ambientes modernos de desenvolvimento, o Robot Framework trabalha
+					junto com práticas de integração contínua, testes manuais
+					e outras estratégias de qualidade, formando uma abordagem
+					completa para engenharia de software.
+
+				</p>
+
+
+
+				<div class="highlight-box">
+
+
+					<h3>
+						Automação eficiente depende de estratégia
+					</h3>
+
+
+					<p>
+
+						Ferramentas como Robot Framework aumentam a velocidade dos testes,
+						mas o verdadeiro valor está na capacidade do profissional
+						de QA em criar cenários inteligentes, identificar riscos
+						e garantir que o software entregue uma boa experiência
+						ao usuário.
+
+					</p>
+
+
+				</div>
+
+			</section> <!-- conclusão -->
+
+		</article>
+
+	</section> <!-- article-layout -->
+
+	<!-- ========================= CTA ========================= -->
+
+	<section class="cta">
+
+
+		<div class="container">
+
+			<h2>Continue aprendendo sobre automação de testes</h2>
+
+			<p>
+				Explore outros conteúdos sobre ferramentas, frameworks
+				e boas práticas utilizadas por profissionais de QA
+				para construir aplicações com mais qualidade.
+			</p>
+
+
+
+			<a href="../index.html" class="btn-primary">
+				Voltar ao Portal
+			</a>
+
+		</div>
+
+	</section>
+
+	<!-- ========================= FOOTER ========================= -->
+
+	<footer>
+
+		<div class="container footer-grid">
+
+
+			<div>
+				<h3>Hora do QA</h3>
+
+				<p>
+					Portal dedicado a compartilhar conhecimento
+					sobre Quality Assurance, automação e tecnologia
+				</p>
+
+			</div>
+
+			<div>
+
+				<h3>Conteúdos</h3>
+
+				<ul>
+
+					<li>
+
+						<a href="automatizados.html">
+							Testes Automatizados
+						</a>
+
+					</li>
+
+
+					<li>
+
+						<a href="manuais.html">
+							Testes Manuais
+						</a>
+
+					</li>
+
+
+					<li>
+
+						<a href="performance.html">
+							Testes de Performance
+						</a>
+
+					</li>
+
+				</ul>
+
+			</div>
+
+			<div>
+
+				<h3>Comunidade</h3>
+
+				<div class="social">
+
+					<a href="https://www.youtube.com/@horadoqa">
+						<i class="fab fa-youtube"></i>
+					</a>
+
+
+					<a href="https://discord.com/invite/8h2HHdKPe5">
+						<i class="fab fa-discord"></i>
+					</a>
+
+				</div>
+			</div>
+
+		</div>
+
+		<div class="copyright">
+			© 2026 Hora do QA • Todos os direitos reservados.
+		</div>
+
+	</footer>
+
+	<!-- ========================= SCRIPTS ========================= -->
+
+	<script src="../assets/js/main.js"></script>
 
 </body>
+
 </html>
